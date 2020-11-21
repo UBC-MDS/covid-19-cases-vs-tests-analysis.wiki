@@ -2,11 +2,14 @@
 
 On this wiki page, you can find useful info and links regarding the group project for DSCI-522.
 
+### Instructor:
+* **Tiffany Timbers** - UBC-MDS instructor
+
 ### Team members:
-* Fatime Selimi
-* Neel Phaterpekar
-* Nicholas Wu
-* Tanmay Sharma
+* **Fatime Selimi** - UBC-MDS student
+* **Neel Phaterpekar** - UBC-MDS student
+* **Nicholas Wu** - UBC-MDS student
+* **Tanmay Sharma** - UBC-MDS student
 
 ### Useful links: 
 
