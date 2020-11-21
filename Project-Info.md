@@ -1,0 +1,21 @@
+# Welcome to the DSCI-522-group-24 wiki!
+
+On this wiki page, you can find useful info and links regarding the group project for DSCI-522.
+
+### Team members:
+* Fatime Selimi
+* Neel Phaterpekar
+* Nicholas Wu
+* Tanmay Sharma
+
+### Useful links: 
+
+| Description  |  Link |
+|---|---|
+|DSCI-522 course   | https://github.ubc.ca/MDS-2020-21/DSCI_522_dsci-workflows_students  |
+| Github repository  |https://github.com/UBC-MDS/dsci-522-group-24   |
+| Milestone 1 link on GitHub  | https://github.ubc.ca/MDS-2020-21/DSCI_522_dsci-workflows_students/tree/master/release/milestone1  |
+| Milestone 1 link on Canvas  |  https://canvas.ubc.ca/courses/59080/assignments/735248?module_item_id=2577411 |
+| Project on GitHub  |  https://github.com/UBC-MDS/dsci-522-group-24/projects/1 |
+| Issues  |  https://github.com/UBC-MDS/dsci-522-group-24/issues |
+| PullRequests  |  https://github.com/UBC-MDS/dsci-522-group-24/pulls |
