@@ -18,4 +18,4 @@ On this wiki page, you can find useful info and links regarding the group projec
 | Milestone 1 link on Canvas  |  https://canvas.ubc.ca/courses/59080/assignments/735248?module_item_id=2577411 |
 | Project on GitHub  |  https://github.com/UBC-MDS/dsci-522-group-24/projects/1 |
 | Issues  |  https://github.com/UBC-MDS/dsci-522-group-24/issues |
-| PullRequests  |  https://github.com/UBC-MDS/dsci-522-group-24/pulls |
+| Pull Requests  |  https://github.com/UBC-MDS/dsci-522-group-24/pulls |
