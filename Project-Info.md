@@ -1,4 +1,4 @@
-# Welcome to the DSCI-522-group-24 wiki!
+# Welcome to the DSCI-522-group-24 wiki 😀 
 
 On this wiki page, you can find useful info and links regarding the group project for DSCI-522.
 
